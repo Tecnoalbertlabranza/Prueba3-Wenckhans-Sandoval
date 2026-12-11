@@ -23,7 +23,7 @@ Incluye:
 
 Complete esta tabla antes de comenzar:
 
-| Integrante | Usuario GitHub | Desafíos |
-|------------|----------------|----------|
-|            |                | 1 y 3    |
-|            |                | 2 y 4    |
+| Integrante        | Usuario GitHub | Desafíos |
+|-------------------|----------------|----------|
+| Bastian Wenckhans |                | 1 y 3    |
+| Cristian Sandoval |                | 2 y 4    |
