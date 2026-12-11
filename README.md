@@ -23,7 +23,9 @@ Incluye:
 
 Complete esta tabla antes de comenzar:
 
-| Integrante        | Usuario GitHub | Desafíos |
-|-------------------|----------------|----------|
-| Bastian Wenckhans |                | 1 y 3    |
-| Cristian Sandoval |                | 2 y 4    |
+| Integrante        | Usuario GitHub      | Desafíos |
+|-------------------|---------------------|----------|
+| Bastian Wenckhans | Tecnoalbertlabranza | 1 y 3    |
+| Cristian Sandoval | Crisnn12            | 2 y 4    |
+
+> **Nota:** La rama `bugfix` fue creada únicamente para completar los usuarios de GitHub en esta tabla del `README.md` mediante Pull Request (ya que la rama `develop` está protegida contra commits directos), situación conversada previamente con la profesora.
